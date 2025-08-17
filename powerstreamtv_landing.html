@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PowerStreamTV - Teste grátis 5 horas</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background-color: #0a0a0a;
+      color: #fff;
+      text-align: center;
+    }
+    header {
+      padding: 40px 20px;
+    }
+    h1 {
+      font-size: 2.5em;
+      margin-bottom: 10px;
+    }
+    h2 {
+      color: #00aaff;
+      margin-top: 10px;
+    }
+    .brand-name {
+      font-size: 3.5em;
+      font-weight: bold;
+      color: #00aaff;
+      margin-bottom: 20px;
+      text-shadow: 0 0 10px #00aaff, 0 0 20px #0077aa;
+      letter-spacing: 2px;
+      animation: glow 2s ease-in-out infinite alternate;
+    }
+    @keyframes glow {
+      from { text-shadow: 0 0 10px #00aaff, 0 0 20px #0077aa; }
+      to { text-shadow: 0 0 20px #00ccff, 0 0 30px #0099cc; }
+    }
+    .cta-btn {
+      display: inline-block;
+      margin-top: 20px;
+      padding: 15px 30px;
+      background: #ff0000;
+      color: #fff;
+      font-size: 1.2em;
+      border-radius: 10px;
+      text-decoration: none;
+      text-shadow: 0 0 10px #ff4444, 0 0 20px #ff0000;
+      animation: pulse 1.5s infinite;
+    }
+    .cta-btn:hover {
+      background: #cc0000;
+    }
+    @keyframes pulse {
+      0% { box-shadow: 0 0 10px #ff0000; }
+      50% { box-shadow: 0 0 25px #ff4444; }
+      100% { box-shadow: 0 0 10px #ff0000; }
+    }
+    .highlight {
+      color: #ff00ff;
+      font-weight: bold;
+      text-shadow: 0 0 12px #ff00ff, 0 0 24px #cc00cc;
+      animation: glowHighlight 1.5s infinite alternate;
+    }
+    @keyframes glowHighlight {
+      from { text-shadow: 0 0 12px #ff00ff, 0 0 24px #cc00cc; }
+      to { text-shadow: 0 0 20px #ff66ff, 0 0 35px #ff00ff; }
+    }
+    .benefits {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      margin: 50px 0;
+    }
+    .benefit {
+      flex: 1 1 250px;
+      margin: 20px;
+      padding: 20px;
+      background: #111;
+      border-radius: 15px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.5);
+    }
+    .benefit h3 {
+      color: #00aaff;
+    }
+    .footer-cta {
+      padding: 50px 20px;
+      background: #111;
+    }
+    .footer-cta h2 {
+      margin-bottom: 20px;
+    }
+    .footer-cta .highlight-msg {
+      color: #ffcc00;
+      font-weight: bold;
+      text-shadow: 0 0 15px #ffcc00, 0 0 30px #ffaa00;
+      display: block;
+      margin-top: 15px;
+      font-size: 1.2em;
+      animation: shine 2s infinite alternate;
+    }
+    @keyframes shine {
+      from { text-shadow: 0 0 15px #ffcc00, 0 0 30px #ffaa00; }
+      to { text-shadow: 0 0 25px #ffee00, 0 0 40px #ffbb00; }
+    }
+    /* Botão flutuante WhatsApp */
+    .whatsapp-float {
+      position: fixed;
+      width: 60px;
+      height: 60px;
+      bottom: 20px;
+      right: 20px;
+      background-color: #25d366;
+      color: #fff;
+      border-radius: 50%;
+      text-align: center;
+      font-size: 30px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.5);
+      z-index: 100;
+    }
+    .whatsapp-float img {
+      width: 35px;
+      margin-top: 12px;
+    }
+  </style>
+
+  <!-- Google Analytics -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);} 
+    gtag('js', new Date());
+    gtag('config', 'G-XXXXXXXXXX');
+  </script>
+
+  <!-- Meta Pixel Facebook -->
+  <script>
+    !function(f,b,e,v,n,t,s)
+    {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+    n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+    if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+    n.queue=[];t=b.createElement(e);t.async=!0;
+    t.src=v;s=b.getElementsByTagName(e)[0];
+    s.parentNode.insertBefore(t,s)}(window, document,'script',
+    'https://connect.facebook.net/en_US/fbevents.js');
+    fbq('init', 'XXXXXXXXXXXXXXX'); 
+    fbq('track', 'PageView');
+  </script>
+  <noscript><img height="1" width="1" style="display:none"
+    src="https://www.facebook.com/tr?id=XXXXXXXXXXXXXXX&ev=PageView&noscript=1"/></noscript>
+</head>
+<body>
+  <header>
+    <div class="brand-name">PowerStreamTV</div>
+    <h1>🔥 Prepare a Pipoca!</h1>
+    <h2>Mais de 8.000 conteúdos esperando por você</h2>
+    <h2>💸 Não pague um absurdo por TV, aqui é <span class="highlight">preço justo</span>!</h2>
+    <a href="https://wa.me/5511921276995?text=Ol%C3%A1%2C+quero+meu+teste+gr%C3%A1tis+de+5+horas+do+PowerStreamTV" class="cta-btn" target="_blank">Teste grátis <span class="highlight">5 horas</span></a>
+  </header>
+
+  <section class="benefits">
+    <div class="benefit">
+      <h3>📱 Multi-dispositivos</h3>
+      <p>Assista no celular, tablet, notebook ou TV.</p>
+    </div>
+    <div class="benefit">
+      <h3>⚡ Qualidade HD 24h</h3>
+      <p>Assista a qualquer hora, sem travar.</p>
+    </div>
+    <div class="benefit">
+      <h3>🎬 Conteúdo Completo</h3>
+      <p>Filmes, séries, esportes e muito mais.</p>
+    </div>
+    <div class="benefit">
+      <h3>📚 Coletâneas</h3>
+      <p>Grandes coleções de filmes e séries organizadas.</p>
+    </div>
+    <div class="benefit">
+      <h3>🏟️ Jogos ao Vivo</h3>
+      <p>Acompanhe partidas em tempo real com qualidade HD.</p>
+    </div>
+    <div class="benefit">
+      <h3>🎟️ Pay‑per‑view</h3>
+      <p>Eventos exclusivos ao seu alcance.</p>
+    </div>
+    <div class="benefit">
+      <h3>⚽ Premiere</h3>
+      <p>Todos os jogos do seu time na palma da mão.</p>
+    </div>
+  </section>
+
+  <section class="footer-cta">
+    <h2>Não perca mais tempo, venha para o futuro da TV online!</h2>
+    <span class="highlight-msg">💸 Não pague um absurdo por TV, aqui é preço justo!</span>
+    <a href="https://wa.me/5511921276995?text=Ol%C3%A1%2C+quero+meu+teste+gr%C3%A1tis+de+5+horas+do+PowerStreamTV" class="cta-btn" target="_blank">Quero meu teste grátis de <span class="highlight">5 horas</span></a>
+  </section>
+
+  <!-- Botão flutuante WhatsApp -->
+  <a href="https://wa.me/5511921276995?text=Ol%C3%A1%2C+quero+meu+teste+gr%C3%A1tis+de+5+horas+do+PowerStreamTV" class="whatsapp-float" target="_blank">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg" alt="WhatsApp">
+  </a>
+</body>
+</html>
